@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="The StackSprint Academy team">
+  <rect width="1200" height="700" fill="#eff1fd"/>
+  <circle cx="1080" cy="110" r="160" fill="#e0e7ff" opacity="0.8"/>
+  <circle cx="90" cy="630" r="160" fill="#e0e7ff" opacity="0.55"/>
+  <rect x="80" y="66" width="1040" height="568" rx="30" fill="#ffffff" stroke="#d9ddf2" stroke-width="2"/>
+  <rect x="120" y="106" width="210" height="16" rx="8" fill="#4338ca" opacity="0.85"/>
+  <rect x="120" y="136" width="150" height="10" rx="5" fill="#d9ddf2"/>
+  <circle cx="260" cy="300" r="92" fill="#e0e7ff"/>
+  <circle cx="260" cy="276" r="32" fill="#4338ca"/>
+  <path d="M202 376 C210 318, 310 318, 318 376 Z" fill="#4338ca"/>
+  <circle cx="214" cy="310" r="9" fill="#4338ca"/><circle cx="306" cy="310" r="9" fill="#4338ca"/>
+  <rect x="170" y="422" width="180" height="14" rx="7" fill="#1e1b4b" opacity="0.8"/>
+  <rect x="196" y="450" width="128" height="10" rx="5" fill="#55537a" opacity="0.55"/><circle cx="600" cy="300" r="92" fill="#e0e7ff"/>
+  <circle cx="600" cy="276" r="32" fill="#4338ca"/>
+  <path d="M542 376 C550 318, 650 318, 658 376 Z" fill="#4338ca"/>
+  <circle cx="554" cy="310" r="9" fill="#4338ca"/><circle cx="646" cy="310" r="9" fill="#4338ca"/>
+  <rect x="510" y="422" width="180" height="14" rx="7" fill="#1e1b4b" opacity="0.8"/>
+  <rect x="536" y="450" width="128" height="10" rx="5" fill="#55537a" opacity="0.55"/><circle cx="940" cy="300" r="92" fill="#e0e7ff"/>
+  <circle cx="940" cy="276" r="32" fill="#4338ca"/>
+  <path d="M882 376 C890 318, 990 318, 998 376 Z" fill="#4338ca"/>
+  <circle cx="894" cy="310" r="9" fill="#4338ca"/><circle cx="986" cy="310" r="9" fill="#4338ca"/>
+  <rect x="850" y="422" width="180" height="14" rx="7" fill="#1e1b4b" opacity="0.8"/>
+  <rect x="876" y="450" width="128" height="10" rx="5" fill="#55537a" opacity="0.55"/>
+</svg>

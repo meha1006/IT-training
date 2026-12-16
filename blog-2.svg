@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="5 signs it is time to upgrade your IT certification training">
+  <rect width="1200" height="700" fill="#1e1b4b"/>
+  <circle cx="1040" cy="120" r="220" fill="#ffffff" opacity="0.22"/>
+  <circle cx="120" cy="620" r="180" fill="#ffffff" opacity="0.16"/>
+  <rect x="80" y="84" width="210" height="44" rx="22" fill="#ffffff" opacity="0.95"/>
+  <text x="185" y="113" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" letter-spacing="2" fill="#1e1b4b">GUIDE 02</text>
+  <text x="80" y="300" font-family="Georgia, serif" font-weight="700" font-size="66" fill="#ffffff">5 signs it is</text>
+  <text x="80" y="386" font-family="Georgia, serif" font-weight="700" font-size="66" fill="#e0e7ff">time to upgrade your</text>
+  <rect x="80" y="464" width="420" height="14" rx="7" fill="#ffffff" opacity="0.55"/>
+  <rect x="80" y="494" width="330" height="14" rx="7" fill="#ffffff" opacity="0.35"/>
+  <rect x="80" y="552" width="230" height="46" rx="23" fill="#ffffff" opacity="0.95"/>
+  <text x="195" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#1e1b4b">STACKSPRINT ACADEM</text>
+  <rect x="880" y="360" width="220" height="220" rx="36" fill="#ffffff" opacity="0.92" transform="rotate(8 990 470)"/>
+  <text x="990" y="500" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="92" fill="#1e1b4b" transform="rotate(8 990 470)">2</text>
+</svg>

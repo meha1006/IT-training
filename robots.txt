@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fffstanza.github.io/seo-assessment-websites/29-it-training-institute/sitemap.xml
